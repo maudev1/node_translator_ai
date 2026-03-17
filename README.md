@@ -51,7 +51,7 @@ translator-app/
 ### 1. Clone o repositório
 
 ```bash
-git clone <seu-repositorio>
+git clone https://github.com/maudev1/node_translator_ai
 cd translator-app
 ```
 
