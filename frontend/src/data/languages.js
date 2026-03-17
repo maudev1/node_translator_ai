@@ -1,0 +1,113 @@
+// Complete list of IETF language tags
+// Format: { code: 'language-COUNTRY', name: 'Language Name (Country)' }
+
+export const languages = [
+  // Major languages with country variants
+  { code: 'en-US', name: 'English (United States)' },
+  { code: 'en-GB', name: 'English (United Kingdom)' },
+  { code: 'en-CA', name: 'English (Canada)' },
+  { code: 'en-AU', name: 'English (Australia)' },
+  { code: 'en-NZ', name: 'English (New Zealand)' },
+  { code: 'en-IE', name: 'English (Ireland)' },
+  { code: 'en-ZA', name: 'English (South Africa)' },
+  
+  { code: 'es-ES', name: 'Spanish (Spain)' },
+  { code: 'es-MX', name: 'Spanish (Mexico)' },
+  { code: 'es-AR', name: 'Spanish (Argentina)' },
+  { code: 'es-CO', name: 'Spanish (Colombia)' },
+  { code: 'es-CL', name: 'Spanish (Chile)' },
+  { code: 'es-PE', name: 'Spanish (Peru)' },
+  { code: 'es-VE', name: 'Spanish (Venezuela)' },
+  
+  { code: 'pt-BR', name: 'Portuguese (Brazil)' },
+  { code: 'pt-PT', name: 'Portuguese (Portugal)' },
+  
+  { code: 'fr-FR', name: 'French (France)' },
+  { code: 'fr-CA', name: 'French (Canada)' },
+  { code: 'fr-BE', name: 'French (Belgium)' },
+  { code: 'fr-CH', name: 'French (Switzerland)' },
+  
+  { code: 'de-DE', name: 'German (Germany)' },
+  { code: 'de-AT', name: 'German (Austria)' },
+  { code: 'de-CH', name: 'German (Switzerland)' },
+  
+  { code: 'it-IT', name: 'Italian (Italy)' },
+  { code: 'it-CH', name: 'Italian (Switzerland)' },
+  
+  { code: 'zh-CN', name: 'Chinese (Simplified, China)' },
+  { code: 'zh-TW', name: 'Chinese (Traditional, Taiwan)' },
+  { code: 'zh-HK', name: 'Chinese (Traditional, Hong Kong)' },
+  
+  { code: 'ja-JP', name: 'Japanese (Japan)' },
+  { code: 'ko-KR', name: 'Korean (South Korea)' },
+  
+  { code: 'ar-SA', name: 'Arabic (Saudi Arabia)' },
+  { code: 'ar-EG', name: 'Arabic (Egypt)' },
+  { code: 'ar-AE', name: 'Arabic (UAE)' },
+  
+  { code: 'ru-RU', name: 'Russian (Russia)' },
+  { code: 'ru-UA', name: 'Russian (Ukraine)' },
+  
+  { code: 'nl-NL', name: 'Dutch (Netherlands)' },
+  { code: 'nl-BE', name: 'Dutch (Belgium)' },
+  
+  { code: 'pl-PL', name: 'Polish (Poland)' },
+  { code: 'tr-TR', name: 'Turkish (Turkey)' },
+  { code: 'sv-SE', name: 'Swedish (Sweden)' },
+  { code: 'no-NO', name: 'Norwegian (Norway)' },
+  { code: 'da-DK', name: 'Danish (Denmark)' },
+  { code: 'fi-FI', name: 'Finnish (Finland)' },
+  { code: 'cs-CZ', name: 'Czech (Czech Republic)' },
+  { code: 'hu-HU', name: 'Hungarian (Hungary)' },
+  { code: 'ro-RO', name: 'Romanian (Romania)' },
+  { code: 'sk-SK', name: 'Slovak (Slovakia)' },
+  { code: 'bg-BG', name: 'Bulgarian (Bulgaria)' },
+  { code: 'hr-HR', name: 'Croatian (Croatia)' },
+  { code: 'sr-RS', name: 'Serbian (Serbia)' },
+  { code: 'sl-SI', name: 'Slovenian (Slovenia)' },
+  { code: 'uk-UA', name: 'Ukrainian (Ukraine)' },
+  { code: 'el-GR', name: 'Greek (Greece)' },
+  { code: 'he-IL', name: 'Hebrew (Israel)' },
+  { code: 'th-TH', name: 'Thai (Thailand)' },
+  { code: 'vi-VN', name: 'Vietnamese (Vietnam)' },
+  { code: 'id-ID', name: 'Indonesian (Indonesia)' },
+  { code: 'ms-MY', name: 'Malay (Malaysia)' },
+  { code: 'hi-IN', name: 'Hindi (India)' },
+  { code: 'bn-BD', name: 'Bengali (Bangladesh)' },
+  { code: 'ur-PK', name: 'Urdu (Pakistan)' },
+  { code: 'fa-IR', name: 'Persian (Iran)' },
+  { code: 'sw-KE', name: 'Swahili (Kenya)' },
+  { code: 'am-ET', name: 'Amharic (Ethiopia)' },
+  { code: 'zu-ZA', name: 'Zulu (South Africa)' },
+  { code: 'af-ZA', name: 'Afrikaans (South Africa)' },
+  
+  // Additional languages
+  { code: 'sq-AL', name: 'Albanian (Albania)' },
+  { code: 'hy-AM', name: 'Armenian (Armenia)' },
+  { code: 'az-AZ', name: 'Azerbaijani (Azerbaijan)' },
+  { code: 'eu-ES', name: 'Basque (Spain)' },
+  { code: 'be-BY', name: 'Belarusian (Belarus)' },
+  { code: 'bs-BA', name: 'Bosnian (Bosnia)' },
+  { code: 'ca-ES', name: 'Catalan (Spain)' },
+  { code: 'et-EE', name: 'Estonian (Estonia)' },
+  { code: 'fil-PH', name: 'Filipino (Philippines)' },
+  { code: 'gl-ES', name: 'Galician (Spain)' },
+  { code: 'ka-GE', name: 'Georgian (Georgia)' },
+  { code: 'is-IS', name: 'Icelandic (Iceland)' },
+  { code: 'kk-KZ', name: 'Kazakh (Kazakhstan)' },
+  { code: 'km-KH', name: 'Khmer (Cambodia)' },
+  { code: 'lo-LA', name: 'Lao (Laos)' },
+  { code: 'lv-LV', name: 'Latvian (Latvia)' },
+  { code: 'lt-LT', name: 'Lithuanian (Lithuania)' },
+  { code: 'mk-MK', name: 'Macedonian (North Macedonia)' },
+  { code: 'mn-MN', name: 'Mongolian (Mongolia)' },
+  { code: 'my-MM', name: 'Burmese (Myanmar)' },
+  { code: 'ne-NP', name: 'Nepali (Nepal)' },
+  { code: 'si-LK', name: 'Sinhala (Sri Lanka)' },
+  { code: 'ta-IN', name: 'Tamil (India)' },
+  { code: 'te-IN', name: 'Telugu (India)' },
+  { code: 'tl-PH', name: 'Tagalog (Philippines)' },
+  { code: 'uz-UZ', name: 'Uzbek (Uzbekistan)' },
+];
+
+export default languages;

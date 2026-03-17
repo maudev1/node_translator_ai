@@ -1,0 +1,30 @@
+{
+  "name": "toa",
+  "version": "1.0.0",
+  "description": "Complete translation system with multiple AI engines, built with Vue.js 3 on the frontend and Node.js + Express on the backend.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.toa.app",
+    "win": {
+      "target": "nsis",
+      "icon": "dist/icon.ico" 
+    },
+    "linux": { "icon": "dist/icon.png" }
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.4.1",
+    "electron-builder": "^26.7.0"
+  },
+  "linux": {
+  "target": "AppImage",
+  "sandbox": false
+}
+
+}
+

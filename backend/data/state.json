@@ -1,0 +1,34 @@
+{
+  "currentIndex": 3,
+  "lastAccessed": "2026-03-17T00:35:48.979Z",
+  "settings": {
+    "autoSave": false,
+    "defaultTranslationEngine": "google",
+    "targetLanguage": "pt-BR",
+    "groqApiToken": "",
+    "gameDirectory": "/home/mrrobot/Desktop/game_diretory",
+    "langName": "Portuguese"
+  },
+  "history": [
+    {
+      "key": "app.menu.home",
+      "translatedText": "Lar",
+      "index": 9,
+      "timestamp": "2026-03-17T00:35:38.457Z"
+    },
+    {
+      "key": "app.menu.home",
+      "translatedText": "Lar",
+      "index": 9,
+      "timestamp": "2026-03-17T00:35:42.763Z"
+    }
+  ],
+  "statistics": {
+    "totalTranslations": 9,
+    "translationsByEngine": {
+      "google": 9,
+      "groq": 0
+    },
+    "lastTranslationDate": "2026-03-17T00:35:34.547Z"
+  }
+}
